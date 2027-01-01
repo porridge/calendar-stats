@@ -53,7 +53,7 @@ require (
 	github.com/googleapis/enterprise-certificate-proxy v0.3.26 // indirect
 	github.com/googleapis/gax-go/v2 v2.27.1 // indirect
 	github.com/stretchr/testify v1.12.1
-	github.com/xyproto/randomstring v1.2.0
+	github.com/xyproto/randomstring v1.2.1
 	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/text v0.45.0 // indirect
 	google.golang.org/grpc v1.86.0 // indirect
